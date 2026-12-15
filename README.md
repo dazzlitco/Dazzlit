@@ -27,3 +27,47 @@ and design.
 - [`RECORD_REGISTER.md`](RECORD_REGISTER.md) — page/section register with
   build, media/content, verification, and push status.
 - [`BRIEF.md`](BRIEF.md) — current project brief and standing instructions.
+
+## First release
+
+Routes in this release:
+
+- `/` — Home
+- `/home` — Home
+- `/about` — About
+- `/contact` — Contact
+
+Remaining pages are deferred until keyword data is provided; they are not
+retired or ignored.
+
+## Local development
+
+Requirements: Node.js 20 or newer.
+
+```bash
+npm install
+npm run dev
+```
+
+## Cloudflare Pages publish settings
+
+- Framework preset: **Next.js (Static HTML Export)** or **None**
+- Build command: `npm run build`
+- Build output directory: `out`
+- Root directory: repository root
+- Node.js version: `20` or newer
+
+The app uses Next.js static export (`output: "export"`), so Cloudflare Pages
+serves the generated `out/` directory without a Node server.
+
+## Contact form endpoint
+
+The contact form is front-end ready. To connect a live endpoint later, set
+this Cloudflare Pages environment variable before building:
+
+```bash
+NEXT_PUBLIC_CONTACT_FORM_ENDPOINT=https://your-form-endpoint.example/submit
+```
+
+Until that variable is set, the form validates and prepares the brief in the
+browser without claiming that a submission was delivered.

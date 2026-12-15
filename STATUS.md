@@ -8,8 +8,8 @@ Last updated: 2026-12-15
 - Brand lockup: **Dazzlit / Global**
 - Repository: `https://github.com/dazzlitco/Dazzlit`
 - Design status: best-of-three homepage preview **approved**
-- Build status: real build started; complete generated website expansion in
-  progress from the approved homepage foundation
+- Build status: first Cloudflare release built and verified locally with Home,
+  About, and Contact only; finalized files pending GitHub push verification
 - Content status: generate everything; generated proof is sample content to
   swap when real results arrive
 - Page/section rule: do not retire or ignore any page/section without Alif's
@@ -44,23 +44,25 @@ errors, no broken images, and no mobile overflow.
 6. After each session build/update is finalized, push all files and recent
    updates to `dazzlitco/Dazzlit` and verify the pushed state on GitHub.
 
-## Current build scope
+## Current build scope — first Cloudflare release
 
-- Home with every approved section complete
-- Solutions index + 8 service pages
-- Industries index + 5 industry pages
-- Work index + case-study detail pages/views
-- Global presence + USA, UK, Canada, Australia, and Dubai/UAE hub pages
-- About, leadership, and culture
-- Technology / Dazzlit OS
-- Insights index + blog, webinar, statistics, and video detail views
-- Careers + role detail views and application form
-- Contact / RFP / Let's Talk
-- Awards, partners, and recognition
-- Resources, tools, and guides
-- FAQ, Privacy, Terms, Cookies, Accessibility, Search, and Sitemap
-- Header, mega-menus, region panel, search, mobile menu, and footer linked to
-  generated pages/views with no dead ends
+Build first, complete with generated everything:
+
+- Home at `/` and `/home`, with every approved homepage section complete
+- About at `/about/`
+- Contact at `/contact/`
+- Header, mobile menu, footer, and CTAs linked only to Home, About, Contact,
+  and on-page sections/forms with no dead ends
+- Cloudflare Pages-ready static export for Alif to publish
+
+Deferred, not retired or ignored, until Alif provides keyword data for pages:
+
+- Solutions and service pages
+- Industries and industry pages
+- Work and case-study detail pages
+- Global presence and hub/location pages
+- Technology, Insights, Careers, Awards/Partners, Resources/Tools/Guides
+- FAQ, legal, search, and sitemap pages
 
 ## Verification standard
 
@@ -88,4 +90,6 @@ Before a session update is finalized:
 | 2026-12-15 | Three designs compared; best-of-three homepage built | Approved | Pending build push |
 | 2026-12-15 | Alif instructed: generate everything; no page/section retired or ignored without his word | Standing rule | Recorded |
 | 2026-12-15 | Preview approved; real build started | In progress | Pending finalized build push |
-| 2026-12-15 | Website name set to Dazzlit; Record Register and STATUS.md created | Complete | Initial records push pending verification |
+| 2026-12-15 | Website name set to Dazzlit; Record Register and STATUS.md created | Complete | Pushed `aa2b305` and verified |
+| 2026-12-15 | First release scope set: Home, About, Contact for Cloudflare; rest deferred until keyword data | Complete | Recorded |
+| 2026-12-15 | Next.js/React/TypeScript first release built: `/`, `/home`, `/about`, `/contact`, not-found, generated media | Built; typecheck/build passed | Pending finalized push |

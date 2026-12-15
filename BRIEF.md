@@ -72,3 +72,10 @@ guides; FAQ; Privacy; Terms; Cookies; Accessibility; Search; Sitemap.
 
 Every page and section must be complete with generated media/content and
 working interactive elements. No dead-end navigation or empty sections.
+
+## First release scope
+
+Alif directed on 2026-12-15: first create `/home`, About, and Contact pages;
+he will publish the site to Cloudflare. The rest of the pages will be built
+when he provides keyword data for pages. Deferred pages remain in the Record
+Register and are not retired or ignored.
