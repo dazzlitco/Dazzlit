@@ -102,3 +102,4 @@ Before a session update is finalized:
 - Remaining registered pages stay deferred until Alif provides keyword data; none are retired or ignored.
 | 2026-12-15 | Publish-readiness fixes: site URL/metadataBase, canonicals (`/home` → `/`), sitemap.xml, robots.txt; removed localhost OG image | Built; typecheck/build passed | This session push; verify remote head |
 - Set `NEXT_PUBLIC_SITE_URL` in Cloudflare Pages to the final Pages URL or custom domain if it differs from `https://dazzlit.pages.dev`.
+- Cloudflare Pages URL: `https://dazzlit.pages.dev/` — confirmed by Alif and verified live 2026-12-15 (Home, About, Contact, sitemap.xml, robots.txt). Default site URL matches, so no `NEXT_PUBLIC_SITE_URL` override is needed for this Pages URL.
