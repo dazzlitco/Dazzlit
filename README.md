@@ -61,9 +61,9 @@ The app uses Next.js static export (`output: "export"`), so Cloudflare Pages
 serves the generated `out/` directory without a Node server.
 
 Set `NEXT_PUBLIC_SITE_URL` in Cloudflare Pages to the final published URL
-(for example `https://dazzlit.pages.dev`, or the custom domain once attached)
+(canonical domain: `https://dazzlit.com`)
 so canonical URLs, Open Graph images, `sitemap.xml`, and `robots.txt` point
-at the right origin. It defaults to `https://dazzlit.pages.dev`.
+at the right origin. It defaults to `https://dazzlit.com`.
 
 ## Contact form endpoint
 

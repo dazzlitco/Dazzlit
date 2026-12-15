@@ -101,5 +101,6 @@ Before a session update is finalized:
 - Generated clients, statistics, cases, testimonials, reviews, awards, and team are sample content until real proof is supplied and swapped in.
 - Remaining registered pages stay deferred until Alif provides keyword data; none are retired or ignored.
 | 2026-12-15 | Publish-readiness fixes: site URL/metadataBase, canonicals (`/home` → `/`), sitemap.xml, robots.txt; removed localhost OG image | Built; typecheck/build passed | This session push; verify remote head |
-- Set `NEXT_PUBLIC_SITE_URL` in Cloudflare Pages to the final Pages URL or custom domain if it differs from `https://dazzlit.pages.dev`.
-- Cloudflare Pages URL: `https://dazzlit.pages.dev/` — confirmed by Alif and verified live 2026-12-15 (Home, About, Contact, sitemap.xml, robots.txt). Default site URL matches, so no `NEXT_PUBLIC_SITE_URL` override is needed for this Pages URL.
+- Canonical domain: `https://dazzlit.com`. `NEXT_PUBLIC_SITE_URL` defaults to it; set the Cloudflare variable only if the canonical domain changes.
+- Cloudflare Pages URL: `https://dazzlit.pages.dev/` — confirmed by Alif and verified live 2026-12-15 (Home, About, Contact, sitemap.xml, robots.txt). Pages URL remains the deployment origin; canonical URLs now use `https://dazzlit.com`.
+- Apex DNS issue reported 2026-12-15: `www.dazzlit.com` opens, `https://dazzlit.com` returns `DNS_PROBE_FINISHED_NXDOMAIN` for Alif, indicating the apex DNS record/custom-domain attachment is missing or not propagated. Fix in Cloudflare: add `dazzlit.com` under Pages Custom domains and ensure proxied CNAME `@` → `dazzlit.pages.dev` in the active Cloudflare zone; remove conflicting apex A/AAAA records.

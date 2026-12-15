@@ -101,3 +101,4 @@ verified on GitHub.
 | 2026-12-15 | Final STATUS.md / Record Register session update | This records commit | Verify remote head after push |
 | 2026-12-15 | Publish-readiness fixes: `lib/site.ts`, sitemap, robots, metadataBase/canonicals, README site-URL note | This session push | Verify remote head after push |
 | 2026-12-15 | Cloudflare Pages live URL confirmed and verified | https://dazzlit.pages.dev/ | Yes — Home, About, Contact, sitemap, robots live |
+| 2026-12-15 | Canonical domain changed to https://dazzlit.com; apex NXDOMAIN DNS fix required in Cloudflare | This session push | Verify remote head; apex DNS pending Alif/Cloudflare |
