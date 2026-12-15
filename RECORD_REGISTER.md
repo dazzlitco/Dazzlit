@@ -22,7 +22,7 @@ verified on GitHub.
 
 | # | Page / view | Route / view | Category | Required sections/content | Build | Media/content | Verification | Push |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Home | `/` | Core | Hero, service selector, proof, about, solutions, work, industries, global coverage, stats, technology, testimonials/reviews, insights, culture/careers, CTA, footer | Built | Generated | Typecheck/build passed | Pending push |
+| 1 | Home | `/` and `/home` | Core | Hero, service selector, proof, about, solutions, work, industries, global coverage, stats, technology, testimonials/reviews, insights, culture/careers, CTA, footer | Built | Generated | Typecheck/build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
 | 2 | Solutions index | `/solutions/` | Solutions | Hero, pillars, all services, outcomes, process, proof, FAQ, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 3 | SEO / AEO | `/solutions/seo-aeo/` | Service | Hero, challenges, deliverables, process, channels, metrics, case, testimonial, FAQ, related, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 4 | PPC / Paid Media | `/solutions/paid-media/` | Service | Hero, challenges, deliverables, process, channels, metrics, case, testimonial, FAQ, related, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
@@ -46,7 +46,7 @@ verified on GitHub.
 | 22 | Canada hub | `/global/canada/` | Location | City/office/team media, local time, languages, specialties, stats, services, proof, careers/contact CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 23 | Australia hub | `/global/australia/` | Location | Sydney/Brisbane media, local time, languages, specialties, stats, services, proof, careers/contact CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 24 | Dubai / UAE hub | `/global/dubai-uae/` | Location | City/office/team media, local time, languages, specialties, stats, services, proof, careers/contact CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
-| 25 | About | `/about/` | Company | Story, positioning, values, leadership, culture, footprint, stats, recognition, careers CTA | Built | Generated | Typecheck/build passed | Pending push |
+| 25 | About | `/about/` | Company | Story, positioning, values, leadership, culture, footprint, stats, recognition, careers CTA | Built | Generated | Typecheck/build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
 | 26 | Leadership | `/about/leadership/` | Company | Leader portraits, roles, bios, expertise, culture, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 27 | Culture | `/about/culture/` | Company | Values, office/team media, benefits, hubs, careers CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 28 | Technology / Dazzlit OS | `/technology/` | Technology | Platform, modules, workflow, integrations, AI/search visibility, reporting, security, demo CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
@@ -57,7 +57,7 @@ verified on GitHub.
 | 33 | Video details | `/insights/videos/<video>/` | Insights | Video poster/player affordance, speakers, transcript/summary, related insights | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 34 | Careers | `/careers/` | Careers | Culture, values, benefits, hubs, role filter, team media, application CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 35 | Role details | `/careers/<role>/` | Careers | Role, hub, responsibilities, requirements, benefits, application form, related roles | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
-| 36 | Contact / RFP / Let's Talk | `/contact/` | Conversion | Hub contacts, service selector, multi-step form, expectations, FAQ, generated media | Built | Generated | Typecheck/build passed | Pending push |
+| 36 | Contact / RFP / Let's Talk | `/contact/` | Conversion | Hub contacts, service selector, multi-step form, expectations, FAQ, generated media | Built | Generated | Typecheck/build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
 | 37 | Awards & Partners | `/awards-partners/` | Proof | Awards, badges, partners, press/recognition, stats, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 38 | Resources index | `/resources/` | Resources | Guides, tools, reports, checklists, search/filter, newsletter CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
 | 39 | Tools | `/resources/tools/` | Resources | Working calculators/generators, instructions, results, related services, CTA | Deferred — keyword data | To generate | Pending keyword data | Not pushed |
@@ -74,21 +74,21 @@ verified on GitHub.
 
 | # | Section | Required content/media/interaction | Build | Verification | Push |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | Header / mega-menus / region / search | Dazzlit / Global lockup, solutions/industries/work/insights/company menus, region panel, search, RFP, Let's Talk, mobile menu | Built | Build passed | Pending push |
-| 2 | Hero | Cinematic generated media, oversized headline, live hub clocks, proof strip, service selector/form, CTAs, scroll cue | Built | Build passed | Pending push |
-| 3 | Client proof | Segmented logo marquees/bands, ratings/reviews, partner/recognition strip | Built | Build passed | Pending push |
-| 4 | About / work intro | Team/office media, leader presence, testimonial, stats, editorial layout | Built | Build passed | Pending push |
-| 5 | Solutions | Eight services with distinct media, outcomes, deliverables, interactive selector | Built | Build passed | Pending push |
-| 6 | Work / case studies | Full-bleed carousel, archive grid, detailed generated cases and results | Built | Build passed | Pending push |
-| 7 | Industries | Five industries with distinct media, challenges, services, metrics, interactive selector | Built | Build passed | Pending push |
-| 8 | Global coverage / hubs | World map, pins/routes, five hub cards/media, languages, local detail, directory | Built | Build passed | Pending push |
-| 9 | Statistics / recognition | Animated counters, awards, partners, press/recognition | Built | Build passed | Pending push |
-| 10 | Technology / Dazzlit OS | Dashboard/product media, live metrics/charts, workflow, integrations | Built | Build passed | Pending push |
-| 11 | Testimonials / reviews | Portraits, roles, companies, ratings, video-testimonial cards | Built | Build passed | Pending push |
-| 12 | Insights | Featured insight, tabs, distinct thumbnails, authors, search/filter/load-more, dialog | Built | Build passed | Pending push |
-| 13 | Culture / careers / leadership | Culture media, values, leader portraits, roles/filter, careers CTA | Built | Build passed | Pending push |
-| 14 | Pre-footer CTA | Rotating platform word, RFP/consultation CTA, hub contact options, generated background | Built | Build passed | Pending push |
-| 15 | Footer | Global/company/solutions/industries/resources/social/newsletter/partners/legal, discreet sample note | Built | Build passed | Pending push |
+| 1 | Header / mega-menus / region / search | Dazzlit / Global lockup, solutions/industries/work/insights/company menus, region panel, search, RFP, Let's Talk, mobile menu | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 2 | Hero | Cinematic generated media, oversized headline, live hub clocks, proof strip, service selector/form, CTAs, scroll cue | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 3 | Client proof | Segmented logo marquees/bands, ratings/reviews, partner/recognition strip | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 4 | About / work intro | Team/office media, leader presence, testimonial, stats, editorial layout | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 5 | Solutions | Eight services with distinct media, outcomes, deliverables, interactive selector | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 6 | Work / case studies | Full-bleed carousel, archive grid, detailed generated cases and results | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 7 | Industries | Five industries with distinct media, challenges, services, metrics, interactive selector | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 8 | Global coverage / hubs | World map, pins/routes, five hub cards/media, languages, local detail, directory | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 9 | Statistics / recognition | Animated counters, awards, partners, press/recognition | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 10 | Technology / Dazzlit OS | Dashboard/product media, live metrics/charts, workflow, integrations | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 11 | Testimonials / reviews | Portraits, roles, companies, ratings, video-testimonial cards | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 12 | Insights | Featured insight, tabs, distinct thumbnails, authors, search/filter/load-more, dialog | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 13 | Culture / careers / leadership | Culture media, values, leader portraits, roles/filter, careers CTA | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 14 | Pre-footer CTA | Rotating platform word, RFP/consultation CTA, hub contact options, generated background | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
+| 15 | Footer | Global/company/solutions/industries/resources/social/newsletter/partners/legal, discreet sample note | Built | Build passed | Pushed `1b9c833` + media `3ad5dba`; verified |
 
 ## Push log
 
@@ -96,4 +96,6 @@ verified on GitHub.
 | --- | --- | --- | --- |
 | 2026-12-15 | Initial README, BRIEF, STATUS, Record Register | `aa2b30550d0f7edc455477df3fd7dc297e21f18e` | Yes |
 | 2026-12-15 | First-release scope: Home, About, Contact; rest deferred pending keyword data | Recorded | No |
-| 2026-12-15 | Next.js first-release code, generated media, updated records | Pending finalized push | No |
+| 2026-12-15 | Next.js first-release code and records | `1b9c833029c229ac56d6d15762f8c3a17aed3bf6` | Yes |
+| 2026-12-15 | Four generated WebP media files under `public/images/` | `3ad5dba035806007ccb1bceff3fabaea1ec3bf75` | Yes — remote blob SHAs match local files |
+| 2026-12-15 | Final STATUS.md / Record Register session update | This records commit | Verify remote head after push |

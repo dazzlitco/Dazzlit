@@ -8,8 +8,8 @@ Last updated: 2026-12-15
 - Brand lockup: **Dazzlit / Global**
 - Repository: `https://github.com/dazzlitco/Dazzlit`
 - Design status: best-of-three homepage preview **approved**
-- Build status: first Cloudflare release built and verified locally with Home,
-  About, and Contact only; finalized files pending GitHub push verification
+- Build status: first Cloudflare release built, verified, and pushed to GitHub
+  with Home (`/` and `/home`), About, and Contact only
 - Content status: generate everything; generated proof is sample content to
   swap when real results arrive
 - Page/section rule: do not retire or ignore any page/section without Alif's
@@ -81,15 +81,22 @@ Before a session update is finalized:
 
 | Date | Session update | Status | GitHub |
 | --- | --- | --- | --- |
-| 2026-12-13 | Global Digital Marketing Agency starter brief prepared | Complete | Pending initial records push |
+| 2026-12-13 | Global Digital Marketing Agency starter brief prepared | Complete | Included in initial records push `aa2b305` |
 | 2026-12-15 | Phase 1 homepage concept built; rejected as generic mockup | Superseded | Not pushed |
 | 2026-12-15 | Geography-led global-concept rebuild completed; still not right | Superseded | Not pushed |
 | 2026-12-15 | Realistic generated homepage preview completed | Superseded | Not pushed |
 | 2026-12-15 | Dynamic premium homepage revision completed | Superseded | Not pushed |
 | 2026-12-15 | Section-completeness/media revision completed | Superseded | Not pushed |
-| 2026-12-15 | Three designs compared; best-of-three homepage built | Approved | Pending build push |
+| 2026-12-15 | Three designs compared; best-of-three homepage built | Approved | Production implementation pushed `1b9c833` |
 | 2026-12-15 | Alif instructed: generate everything; no page/section retired or ignored without his word | Standing rule | Recorded |
-| 2026-12-15 | Preview approved; real build started | In progress | Pending finalized build push |
+| 2026-12-15 | Preview approved; real build started | Complete for first release | Pushed `1b9c833` + media `3ad5dba` |
 | 2026-12-15 | Website name set to Dazzlit; Record Register and STATUS.md created | Complete | Pushed `aa2b305` and verified |
 | 2026-12-15 | First release scope set: Home, About, Contact for Cloudflare; rest deferred until keyword data | Complete | Recorded |
-| 2026-12-15 | Next.js/React/TypeScript first release built: `/`, `/home`, `/about`, `/contact`, not-found, generated media | Built; typecheck/build passed | Pending finalized push |
+| 2026-12-15 | Next.js/React/TypeScript first release built: `/`, `/home`, `/about`, `/contact`, not-found, generated media | Built; typecheck/build passed | Code `1b9c833029c229ac56d6d15762f8c3a17aed3bf6`; media `3ad5dba035806007ccb1bceff3fabaea1ec3bf75`; verified on GitHub |
+
+## First-release publish notes
+
+- Cloudflare Pages: framework preset Next.js (Static HTML Export), build command `npm run build`, output directory `out`, root directory blank, Node.js 20+.
+- Contact form is endpoint-ready through `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT`; without that variable it prepares a brief and does not claim delivery.
+- Generated clients, statistics, cases, testimonials, reviews, awards, and team are sample content until real proof is supplied and swapped in.
+- Remaining registered pages stay deferred until Alif provides keyword data; none are retired or ignored.
