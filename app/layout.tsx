@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { Footer, Header } from "@/components/Site";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "/" },
   title: {
     default: "Dazzlit / Global — Global Digital Marketing Agency",
     template: "%s | Dazzlit / Global",

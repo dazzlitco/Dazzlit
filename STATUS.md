@@ -100,3 +100,5 @@ Before a session update is finalized:
 - Contact form is endpoint-ready through `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT`; without that variable it prepares a brief and does not claim delivery.
 - Generated clients, statistics, cases, testimonials, reviews, awards, and team are sample content until real proof is supplied and swapped in.
 - Remaining registered pages stay deferred until Alif provides keyword data; none are retired or ignored.
+| 2026-12-15 | Publish-readiness fixes: site URL/metadataBase, canonicals (`/home` → `/`), sitemap.xml, robots.txt; removed localhost OG image | Built; typecheck/build passed | This session push; verify remote head |
+- Set `NEXT_PUBLIC_SITE_URL` in Cloudflare Pages to the final Pages URL or custom domain if it differs from `https://dazzlit.pages.dev`.

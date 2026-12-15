@@ -99,3 +99,4 @@ verified on GitHub.
 | 2026-12-15 | Next.js first-release code and records | `1b9c833029c229ac56d6d15762f8c3a17aed3bf6` | Yes |
 | 2026-12-15 | Four generated WebP media files under `public/images/` | `3ad5dba035806007ccb1bceff3fabaea1ec3bf75` | Yes — remote blob SHAs match local files |
 | 2026-12-15 | Final STATUS.md / Record Register session update | This records commit | Verify remote head after push |
+| 2026-12-15 | Publish-readiness fixes: `lib/site.ts`, sitemap, robots, metadataBase/canonicals, README site-URL note | This session push | Verify remote head after push |
